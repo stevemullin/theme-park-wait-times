@@ -1318,3 +1318,47 @@ ts_utc,ts_local,park,ride,wait,status,source
 2026-12-22T17:56:52+00:00,2026-12-22T12:56:52-05:00,Epic Universe,Harry Potter and the Battle at the Ministry,130,operating,themeparks_wiki
 2026-12-22T17:56:52+00:00,2026-12-22T12:56:52-05:00,Epic Universe,Mine-Cart Madness,175,operating,themeparks_wiki
 2026-12-22T17:56:52+00:00,2026-12-22T12:56:52-05:00,Epic Universe,Curse of the Werewolf,90,operating,themeparks_wiki
+2026-12-22T22:57:05+00:00,2026-12-22T17:57:05-05:00,Universal Studios Florida,E.T. Adventure,35,operating,themeparks_wiki
+2026-12-22T22:57:05+00:00,2026-12-22T17:57:05-05:00,Universal Studios Florida,Hogwarts Express - Last Train,,closed,themeparks_wiki
+2026-12-22T22:57:05+00:00,2026-12-22T17:57:05-05:00,Universal Studios Florida,Illumination's Villain-Con Minion Blast,5,operating,themeparks_wiki
+2026-12-22T22:57:05+00:00,2026-12-22T17:57:05-05:00,Universal Studios Florida,Trolls Trollercoaster,35,operating,themeparks_wiki
+2026-12-22T22:57:05+00:00,2026-12-22T17:57:05-05:00,Universal Studios Florida,Race Through New York Starring Jimmy Fallon,25,operating,themeparks_wiki
+2026-12-22T22:57:05+00:00,2026-12-22T17:57:05-05:00,Universal Studios Florida,Harry Potter and the Escape from Gringotts,45,operating,themeparks_wiki
+2026-12-22T22:57:05+00:00,2026-12-22T17:57:05-05:00,Universal Studios Florida,Despicable Me Minion Mayhem,15,operating,themeparks_wiki
+2026-12-22T22:57:05+00:00,2026-12-22T17:57:05-05:00,Universal Studios Florida,TRANSFORMERS: The Ride-3D,20,operating,themeparks_wiki
+2026-12-22T22:57:05+00:00,2026-12-22T17:57:05-05:00,Universal Studios Florida,The Simpsons Ride,15,operating,themeparks_wiki
+2026-12-22T22:57:05+00:00,2026-12-22T17:57:05-05:00,Universal Studios Florida,MEN IN BLACK Alien Attack,20,operating,themeparks_wiki
+2026-12-22T22:57:05+00:00,2026-12-22T17:57:05-05:00,Universal Studios Florida,Kang & Kodos' Twirl 'n' Hurl,20,operating,themeparks_wiki
+2026-12-22T22:57:05+00:00,2026-12-22T17:57:05-05:00,Universal Studios Florida,Revenge of the Mummy,45,operating,themeparks_wiki
+2026-12-22T22:57:05+00:00,2026-12-22T17:57:05-05:00,Universal Studios Florida,Hogwarts Express - King's Cross Station,60,operating,themeparks_wiki
+2026-12-22T22:57:05+00:00,2026-12-22T17:57:05-05:00,Universal Studios Florida,Hogwarts Express - First Train,,closed,themeparks_wiki
+2026-12-22T22:57:05+00:00,2026-12-22T17:57:05-05:00,Islands of Adventure,Hogwarts Express - Hogsmeade Station,35,operating,themeparks_wiki
+2026-12-22T22:57:05+00:00,2026-12-22T17:57:05-05:00,Islands of Adventure,The Cat in The Hat,20,operating,themeparks_wiki
+2026-12-22T22:57:05+00:00,2026-12-22T17:57:05-05:00,Islands of Adventure,Flight of the Hippogriff,55,operating,themeparks_wiki
+2026-12-22T22:57:05+00:00,2026-12-22T17:57:05-05:00,Islands of Adventure,Doctor Doom's Fearfall,20,operating,themeparks_wiki
+2026-12-22T22:57:05+00:00,2026-12-22T17:57:05-05:00,Islands of Adventure,Skull Island: Reign of Kong,25,operating,themeparks_wiki
+2026-12-22T22:57:05+00:00,2026-12-22T17:57:05-05:00,Islands of Adventure,Caro-Seuss-el,15,operating,themeparks_wiki
+2026-12-22T22:57:05+00:00,2026-12-22T17:57:05-05:00,Islands of Adventure,Pteranodon Flyers,50,operating,themeparks_wiki
+2026-12-22T22:57:05+00:00,2026-12-22T17:57:05-05:00,Islands of Adventure,Hagrid's Magical Creatures Motorbike Adventure,90,operating,themeparks_wiki
+2026-12-22T22:57:05+00:00,2026-12-22T17:57:05-05:00,Islands of Adventure,Jurassic World VelociCoaster,100,operating,themeparks_wiki
+2026-12-22T22:57:05+00:00,2026-12-22T17:57:05-05:00,Islands of Adventure,Harry Potter and the Forbidden Journey,25,operating,themeparks_wiki
+2026-12-22T22:57:05+00:00,2026-12-22T17:57:05-05:00,Islands of Adventure,The Amazing Adventures of Spider-Man,35,operating,themeparks_wiki
+2026-12-22T22:57:05+00:00,2026-12-22T17:57:05-05:00,Islands of Adventure,Dudley Do-Right's Ripsaw Falls,5,operating,themeparks_wiki
+2026-12-22T22:57:05+00:00,2026-12-22T17:57:05-05:00,Islands of Adventure,"One Fish, Two Fish, Red Fish, Blue Fish",35,operating,themeparks_wiki
+2026-12-22T22:57:05+00:00,2026-12-22T17:57:05-05:00,Islands of Adventure,Popeye & Bluto's Bilge-Rat Barges,5,operating,themeparks_wiki
+2026-12-22T22:57:05+00:00,2026-12-22T17:57:05-05:00,Islands of Adventure,Storm Force Accelatron,10,operating,themeparks_wiki
+2026-12-22T22:57:05+00:00,2026-12-22T17:57:05-05:00,Islands of Adventure,The High in the Sky Seuss Trolley Train Ride,50,operating,themeparks_wiki
+2026-12-22T22:57:05+00:00,2026-12-22T17:57:05-05:00,Islands of Adventure,Jurassic Park River Adventure,,closed,themeparks_wiki
+2026-12-22T22:57:05+00:00,2026-12-22T17:57:05-05:00,Islands of Adventure,The Incredible Hulk Coaster,90,operating,themeparks_wiki
+2026-12-22T22:57:05+00:00,2026-12-22T17:57:05-05:00,Epic Universe,Yoshi's Adventure,45,operating,themeparks_wiki
+2026-12-22T22:57:05+00:00,2026-12-22T17:57:05-05:00,Epic Universe,Constellation Carousel,30,operating,themeparks_wiki
+2026-12-22T22:57:05+00:00,2026-12-22T17:57:05-05:00,Epic Universe,Bowser Jr. Challenge,10,operating,themeparks_wiki
+2026-12-22T22:57:05+00:00,2026-12-22T17:57:05-05:00,Epic Universe,Monsters Unchained: The Frankenstein Experiment,20,operating,themeparks_wiki
+2026-12-22T22:57:05+00:00,2026-12-22T17:57:05-05:00,Epic Universe,Fyre Drill,5,operating,themeparks_wiki
+2026-12-22T22:57:05+00:00,2026-12-22T17:57:05-05:00,Epic Universe,Mario Kart: Bowser's Challenge,70,operating,themeparks_wiki
+2026-12-22T22:57:05+00:00,2026-12-22T17:57:05-05:00,Epic Universe,Stardust Racers,25,operating,themeparks_wiki
+2026-12-22T22:57:05+00:00,2026-12-22T17:57:05-05:00,Epic Universe,Dragon Racer's Rally,50,operating,themeparks_wiki
+2026-12-22T22:57:05+00:00,2026-12-22T17:57:05-05:00,Epic Universe,Hiccup's Wing Gliders,120,operating,themeparks_wiki
+2026-12-22T22:57:05+00:00,2026-12-22T17:57:05-05:00,Epic Universe,Harry Potter and the Battle at the Ministry,90,operating,themeparks_wiki
+2026-12-22T22:57:05+00:00,2026-12-22T17:57:05-05:00,Epic Universe,Mine-Cart Madness,135,operating,themeparks_wiki
+2026-12-22T22:57:05+00:00,2026-12-22T17:57:05-05:00,Epic Universe,Curse of the Werewolf,70,operating,themeparks_wiki

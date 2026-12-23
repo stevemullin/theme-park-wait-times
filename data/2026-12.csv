@@ -1450,3 +1450,47 @@ ts_utc,ts_local,park,ride,wait,status,source
 2026-12-23T10:49:06+00:00,2026-12-23T05:49:06-05:00,Epic Universe,Harry Potter and the Battle at the Ministry,,closed,themeparks_wiki
 2026-12-23T10:49:06+00:00,2026-12-23T05:49:06-05:00,Epic Universe,Mine-Cart Madness,,closed,themeparks_wiki
 2026-12-23T10:49:06+00:00,2026-12-23T05:49:06-05:00,Epic Universe,Curse of the Werewolf,,closed,themeparks_wiki
+2026-12-23T17:52:42+00:00,2026-12-23T12:52:42-05:00,Universal Studios Florida,E.T. Adventure,65,operating,themeparks_wiki
+2026-12-23T17:52:42+00:00,2026-12-23T12:52:42-05:00,Universal Studios Florida,Hogwarts Express - Last Train,,closed,themeparks_wiki
+2026-12-23T17:52:42+00:00,2026-12-23T12:52:42-05:00,Universal Studios Florida,Illumination's Villain-Con Minion Blast,5,operating,themeparks_wiki
+2026-12-23T17:52:42+00:00,2026-12-23T12:52:42-05:00,Universal Studios Florida,Trolls Trollercoaster,35,operating,themeparks_wiki
+2026-12-23T17:52:42+00:00,2026-12-23T12:52:42-05:00,Universal Studios Florida,Race Through New York Starring Jimmy Fallon,20,operating,themeparks_wiki
+2026-12-23T17:52:42+00:00,2026-12-23T12:52:42-05:00,Universal Studios Florida,Harry Potter and the Escape from Gringotts,60,operating,themeparks_wiki
+2026-12-23T17:52:42+00:00,2026-12-23T12:52:42-05:00,Universal Studios Florida,Despicable Me Minion Mayhem,45,operating,themeparks_wiki
+2026-12-23T17:52:42+00:00,2026-12-23T12:52:42-05:00,Universal Studios Florida,TRANSFORMERS: The Ride-3D,35,operating,themeparks_wiki
+2026-12-23T17:52:42+00:00,2026-12-23T12:52:42-05:00,Universal Studios Florida,The Simpsons Ride,25,operating,themeparks_wiki
+2026-12-23T17:52:42+00:00,2026-12-23T12:52:42-05:00,Universal Studios Florida,MEN IN BLACK Alien Attack,25,operating,themeparks_wiki
+2026-12-23T17:52:42+00:00,2026-12-23T12:52:42-05:00,Universal Studios Florida,Kang & Kodos' Twirl 'n' Hurl,35,operating,themeparks_wiki
+2026-12-23T17:52:42+00:00,2026-12-23T12:52:42-05:00,Universal Studios Florida,Revenge of the Mummy,25,operating,themeparks_wiki
+2026-12-23T17:52:42+00:00,2026-12-23T12:52:42-05:00,Universal Studios Florida,Hogwarts Express - King's Cross Station,15,operating,themeparks_wiki
+2026-12-23T17:52:42+00:00,2026-12-23T12:52:42-05:00,Universal Studios Florida,Hogwarts Express - First Train,,closed,themeparks_wiki
+2026-12-23T17:52:42+00:00,2026-12-23T12:52:42-05:00,Islands of Adventure,Hogwarts Express - Hogsmeade Station,15,operating,themeparks_wiki
+2026-12-23T17:52:42+00:00,2026-12-23T12:52:42-05:00,Islands of Adventure,The Cat in The Hat,15,operating,themeparks_wiki
+2026-12-23T17:52:42+00:00,2026-12-23T12:52:42-05:00,Islands of Adventure,Flight of the Hippogriff,70,operating,themeparks_wiki
+2026-12-23T17:52:42+00:00,2026-12-23T12:52:42-05:00,Islands of Adventure,Doctor Doom's Fearfall,35,operating,themeparks_wiki
+2026-12-23T17:52:42+00:00,2026-12-23T12:52:42-05:00,Islands of Adventure,Skull Island: Reign of Kong,55,operating,themeparks_wiki
+2026-12-23T17:52:42+00:00,2026-12-23T12:52:42-05:00,Islands of Adventure,Caro-Seuss-el,15,operating,themeparks_wiki
+2026-12-23T17:52:42+00:00,2026-12-23T12:52:42-05:00,Islands of Adventure,Pteranodon Flyers,,down,themeparks_wiki
+2026-12-23T17:52:42+00:00,2026-12-23T12:52:42-05:00,Islands of Adventure,Hagrid's Magical Creatures Motorbike Adventure,90,operating,themeparks_wiki
+2026-12-23T17:52:42+00:00,2026-12-23T12:52:42-05:00,Islands of Adventure,Jurassic World VelociCoaster,55,operating,themeparks_wiki
+2026-12-23T17:52:42+00:00,2026-12-23T12:52:42-05:00,Islands of Adventure,Harry Potter and the Forbidden Journey,35,operating,themeparks_wiki
+2026-12-23T17:52:42+00:00,2026-12-23T12:52:42-05:00,Islands of Adventure,The Amazing Adventures of Spider-Man,55,operating,themeparks_wiki
+2026-12-23T17:52:42+00:00,2026-12-23T12:52:42-05:00,Islands of Adventure,Dudley Do-Right's Ripsaw Falls,25,operating,themeparks_wiki
+2026-12-23T17:52:42+00:00,2026-12-23T12:52:42-05:00,Islands of Adventure,"One Fish, Two Fish, Red Fish, Blue Fish",50,operating,themeparks_wiki
+2026-12-23T17:52:42+00:00,2026-12-23T12:52:42-05:00,Islands of Adventure,Popeye & Bluto's Bilge-Rat Barges,,down,themeparks_wiki
+2026-12-23T17:52:42+00:00,2026-12-23T12:52:42-05:00,Islands of Adventure,Storm Force Accelatron,5,operating,themeparks_wiki
+2026-12-23T17:52:42+00:00,2026-12-23T12:52:42-05:00,Islands of Adventure,The High in the Sky Seuss Trolley Train Ride,50,operating,themeparks_wiki
+2026-12-23T17:52:42+00:00,2026-12-23T12:52:42-05:00,Islands of Adventure,Jurassic Park River Adventure,,closed,themeparks_wiki
+2026-12-23T17:52:42+00:00,2026-12-23T12:52:42-05:00,Islands of Adventure,The Incredible Hulk Coaster,25,operating,themeparks_wiki
+2026-12-23T17:52:42+00:00,2026-12-23T12:52:42-05:00,Epic Universe,Yoshi's Adventure,90,operating,themeparks_wiki
+2026-12-23T17:52:42+00:00,2026-12-23T12:52:42-05:00,Epic Universe,Constellation Carousel,30,operating,themeparks_wiki
+2026-12-23T17:52:42+00:00,2026-12-23T12:52:42-05:00,Epic Universe,Bowser Jr. Challenge,5,operating,themeparks_wiki
+2026-12-23T17:52:42+00:00,2026-12-23T12:52:42-05:00,Epic Universe,Monsters Unchained: The Frankenstein Experiment,60,operating,themeparks_wiki
+2026-12-23T17:52:42+00:00,2026-12-23T12:52:42-05:00,Epic Universe,Fyre Drill,50,operating,themeparks_wiki
+2026-12-23T17:52:42+00:00,2026-12-23T12:52:42-05:00,Epic Universe,Mario Kart: Bowser's Challenge,105,operating,themeparks_wiki
+2026-12-23T17:52:42+00:00,2026-12-23T12:52:42-05:00,Epic Universe,Stardust Racers,70,operating,themeparks_wiki
+2026-12-23T17:52:42+00:00,2026-12-23T12:52:42-05:00,Epic Universe,Dragon Racer's Rally,60,operating,themeparks_wiki
+2026-12-23T17:52:42+00:00,2026-12-23T12:52:42-05:00,Epic Universe,Hiccup's Wing Gliders,55,operating,themeparks_wiki
+2026-12-23T17:52:42+00:00,2026-12-23T12:52:42-05:00,Epic Universe,Harry Potter and the Battle at the Ministry,,down,themeparks_wiki
+2026-12-23T17:52:42+00:00,2026-12-23T12:52:42-05:00,Epic Universe,Mine-Cart Madness,150,operating,themeparks_wiki
+2026-12-23T17:52:42+00:00,2026-12-23T12:52:42-05:00,Epic Universe,Curse of the Werewolf,60,operating,themeparks_wiki
